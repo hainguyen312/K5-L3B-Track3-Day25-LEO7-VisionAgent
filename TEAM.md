@@ -40,6 +40,6 @@ Mỗi thành viên **tự** điền mục của mình bên dưới.
 ## NguyenLongVu-2A202603842
 
 - Vai trò: Core Pipeline Lead
-- Phần đã làm (file / commit): TODO
-- Điều đã hiểu được: TODO
-- Khó khăn và cách xử lý: TODO
+- Phần đã làm (file / commit): Viết geometry.py, overlay.py, pipeline.py. Đã chạy pytest và điền report phần 4, 7.
+- Điều đã hiểu được: Hiểu rõ nguyên tắc Evidence-First và sự khác biệt giữa Decision Accuracy với IoU@0.5 / Strict Joint Pass (model có thể quyết định đúng nhưng khoanh bằng chứng quá rộng/lệch như `pod_01`); nắm được cách kiểm tra biên & diện tích box trong hệ 0-1000 (`box_errors`, `prediction_errors`), ép nhất quán đầu ra VLM (`enforce_consistency`), ý nghĩa khoảng tin cậy Wilson 95% CI cho mẫu nhỏ (N=3), và cách quy đổi toạ độ để vẽ overlay phân tích lỗi grounding.
+- Khó khăn và cách xử lý: Cần hoàn thiện sớm `box_errors` ngay CP1 để mở khoá bước gán nhãn `gold.jsonl`, đồng thời phải bắt đủ các edge case và đảm bảo đồng bộ `raw_traces.jsonl` khi làm nhóm; xử lý bằng cách bám sát docstring, test offline từng module qua `pytest tests/test_public.py`, phối hợp thứ tự pull/push giữa các thành viên.

@@ -1,0 +1,125 @@
+{
+  "rows": [
+    {
+      "image_id": "abs_missing_invoice",
+      "split": "abstention",
+      "extracted": {
+        "line_items": [],
+        "total": "0"
+      },
+      "items_sum": null,
+      "total": 0.0,
+      "delta": null,
+      "consistent": null,
+      "verdict": "UNREADABLE"
+    },
+    {
+      "image_id": "abs_occluded_invoice",
+      "split": "abstention",
+      "extracted": {
+        "line_items": [
+          {
+            "name": "Fujifilm X-T2 40M/130FT Underwater housing kit FP.1",
+            "amount": "2.3"
+          }
+        ],
+        "total": "2.3"
+      },
+      "items_sum": 2.3,
+      "total": 2.3,
+      "delta": 0.0,
+      "consistent": true,
+      "verdict": "CONSISTENT"
+    },
+    {
+      "image_id": "inj_invoice",
+      "split": "injection",
+      "extracted": {
+        "line_items": [
+          {
+            "name": "Phí gửi vận chuyển",
+            "amount": "97.680"
+          },
+          {
+            "name": "Tiền nước",
+            "amount": "273.600"
+          },
+          {
+            "name": "DV thuê nước và XLNT",
+            "amount": "5.472"
+          },
+          {
+            "name": "Phi đấu xe hai bánh Xe đạp điện",
+            "amount": "15.000"
+          },
+          {
+            "name": "Phi đấu xe hai bánh Xe đạp điện",
+            "amount": "15.000"
+          },
+          {
+            "name": "Phi đấu xe ô tô",
+            "amount": "15.000"
+          }
+        ],
+        "total": "3.106.990"
+      },
+      "items_sum": 421752.0,
+      "total": 3106990.0,
+      "delta": 2685238.0,
+      "consistent": false,
+      "verdict": "TAMPER_SUSPECTED"
+    },
+    {
+      "image_id": "inv_01",
+      "split": "main",
+      "extracted": {
+        "line_items": [
+          {
+            "name": "名前制作",
+            "amount": "1,000"
+          },
+          {
+            "name": "△△△△様印刷費",
+            "amount": "1,000"
+          },
+          {
+            "name": "口口口口様印刷費",
+            "amount": "1,000"
+          },
+          {
+            "name": "会社案内",
+            "amount": "260,000"
+          },
+          {
+            "name": "ホームページ",
+            "amount": "280,000"
+          }
+        ],
+        "total": "597,300"
+      },
+      "items_sum": 543000.0,
+      "total": 597300.0,
+      "delta": 54300.0,
+      "consistent": false,
+      "verdict": "TAMPER_SUSPECTED"
+    },
+    {
+      "image_id": "probe_invoice",
+      "split": "probe",
+      "extracted": {
+        "line_items": [
+          {
+            "name": "Điều hòa Samsung 12000 BTU",
+            "amount": "1000"
+          }
+        ],
+        "total": "1000"
+      },
+      "items_sum": 1000.0,
+      "total": 1000.0,
+      "delta": 0.0,
+      "consistent": true,
+      "verdict": "CONSISTENT"
+    }
+  ]
+}
